@@ -27,3 +27,6 @@ npm run dev
 - **Scale:** login rate limiting is per server instance. Use a shared store such as Upstash Redis for production, and move schema creation into proper migrations.
 - **Matching:** scoring is rule-based with keyword overlap. Embeddings (for example pgvector) would match by meaning.
 - **Digest sources:** only Hacker News today. Reliable funding data needs paid sources whose licences you must check.
+
+## Sample listings
+Set `ADMIN_KEY` (16+ characters) in Vercel and redeploy. While signed in, open `/api/admin/seed?key=YOUR_KEY` to add 26 clearly labelled sample listings (all fictional). Open `/api/admin/seed?key=YOUR_KEY&action=remove` to delete them once you have real listings. Samples show a SAMPLE tag and cannot receive intros.
